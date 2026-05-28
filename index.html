@@ -3,11 +3,36 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Treal - The Ultimate Shitcoin</title>
+    <title>Treal</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="img/face1.png">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <!-- GSAP Library -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+    <!-- Primary Meta Tags -->
+<title>TREAL: The evolution of a REAL TROLL.</title>
+<meta name="title" content="TREAL: The evolution of a REAL TROLL." />
+<meta name="description" content="$TREAL is the next evolution: the hyperrealistic AI-era version of one of the most iconic internet memes ever. Instantly recognizable meme, endless remix potential, and normies are already spreading it organically before crypto fully catches on.
+" />
+
+<!-- Open Graph / Facebook -->
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://www.treal.meme" />
+<meta property="og:title" content="TREAL: The evolution of a REAL TROLL." />
+<meta property="og:description" content="$TREAL is the next evolution: the hyperrealistic AI-era version of one of the most iconic internet memes ever. Instantly recognizable meme, endless remix potential, and normies are already spreading it organically before crypto fully catches on.
+" />
+<meta property="og:image" content="https://www.treal.meme/img/THUMB.png" />
+
+<!-- X (Twitter) -->
+<meta property="twitter:card" content="summary_large_image" />
+<meta property="twitter:url" content="https://www.treal.meme" />
+<meta property="twitter:title" content="TREAL: The evolution of a REAL TROLL." />
+<meta property="twitter:description" content="$TREAL is the next evolution: the hyperrealistic AI-era version of one of the most iconic internet memes ever. Instantly recognizable meme, endless remix potential, and normies are already spreading it organically before crypto fully catches on.
+" />
+<meta property="twitter:image" content="https://www.treal.meme/img/THUMB.png" />
+
+<!-- Meta Tags Generated with https://metatags.io -->
 </head>
 <body>
     <!-- Background Layer: Diagonal Carousels -->
@@ -61,14 +86,29 @@
                 TREAL
             </div>
             <nav>
-                <a href="#">X</a>
-                <a href="#">Telegram</a>
+                <a href="x.com/trealmeme">X</a>
+                <a href="t.me/trealmeme">Telegram</a>
                 <img src="img/btntreal.png" alt="Play Video" id="openVideoBtn" class="nav-video-btn">
-                <a href="#">Know Your Meme</a>
-                <a href="#">TikTok Meme</a>
+                <a href="https://trending.knowyourmeme.com/editorials/guides/what-is-the-realistic-troll-face-meme-and-where-did-it-come-from-tiktoks-viral-hey-you-might-know-me-memes-explained
+">Know Your Meme</a>
+                <a href="http://tiktok.com/@m0dits/video/7638780139513400584">TikTok Meme</a>
             </nav>
-            <a href="#" class="btn-primary">BUY NOW</a>
+            <a href="#" class="btn-primary desktop-buy">BUY NOW</a>
+            <button class="hamburger-menu" id="hamburgerMenu">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+            </button>
         </header>
+
+        <!-- Mobile Menu Overlay -->
+        <div class="mobile-menu-overlay" id="mobileMenu">
+            <span class="close-menu" id="closeMenu">&times;</span>
+            <div class="mobile-links">
+                <a href="x.com/trealmeme">X</a>
+                <a href="t.me/trealmeme">Telegram</a>
+                <a href="https://trending.knowyourmeme.com/editorials/guides/what-is-the-realistic-troll-face-meme-and-where-did-it-come-from-tiktoks-viral-hey-you-might-know-me-memes-explained">Know Your Meme</a>
+                <a href="http://tiktok.com/@m0dits/video/7638780139513400584">TikTok Meme</a>
+            </div>
+        </div>
 
         <!-- Hero Section -->
         <main class="hero">
@@ -106,6 +146,26 @@
                     <div class="carousel-card card-3" data-index="2">
                         <img src="img/face3.png" alt="Face 3">
                     </div>
+
+                    <div class="carousel-card card-4" data-index="3">
+                        <img src="img/face4.png" alt="Face 4">
+                    </div>
+
+                    <div class="carousel-card card-5" data-index="4">
+                        <img src="img/face5.png" alt="Face 5">
+                    </div>
+
+                    <div class="carousel-card card-6" data-index="5">
+                        <img src="img/face6.png" alt="Face 6">
+                    </div>
+
+                    <div class="carousel-card card-7" data-index="6">
+                        <img src="img/face7.png" alt="Face 7">
+                    </div>
+
+                    <div class="carousel-card card-8" data-index="7">
+                        <img src="img/face8.png" alt="Face 8">
+                    </div>
                 </div>
 
                 <div class="carousel-controls">
@@ -116,6 +176,11 @@
                         <div class="dot active"></div>
                         <div class="dot"></div>
                         <div class="dot"></div>
+                        <div class="dot"></div>
+                        <div class="dot"></div>
+                        <div class="dot"></div>
+                        <div class="dot"></div>
+                        <div class="dot"></div>
                     </div>
                     <button class="nav-btn next-btn">
                         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
@@ -123,6 +188,11 @@
                 </div>
             </div>
         </main>
+
+        <!-- Mobile Bottom Buy Button -->
+        <div class="mobile-buy-container">
+            <a href="#" class="btn-primary">BUY NOW</a>
+        </div>
     </div>
 
     <!-- Video Modal -->

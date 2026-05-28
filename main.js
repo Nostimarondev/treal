@@ -15,37 +15,20 @@ document.addEventListener("DOMContentLoaded", () => {
         const nextIndex = (currentIndex + 1) % totalCards;
         const prevIndex = (currentIndex - 1 + totalCards) % totalCards;
 
-        // Animate the Active Card (Front Center)
-        gsap.to(cards[activeIndex], {
-            x: '0%',
-            scale: 1,
-            z: 0,
-            opacity: 1,
-            zIndex: 3,
-            duration: 0.8,
-            ease: "power3.inOut"
-        });
-
-        // Animate the Next Card (Right Back)
-        gsap.to(cards[nextIndex], {
-            x: '50%',
-            scale: 0.7,
-            z: -100,
-            opacity: 0.6,
-            zIndex: 1,
-            duration: 0.8,
-            ease: "power3.inOut"
-        });
-
-        // Animate the Previous Card (Left Back)
-        gsap.to(cards[prevIndex], {
-            x: '-50%',
-            scale: 0.7,
-            z: -100,
-            opacity: 0.6,
-            zIndex: 1,
-            duration: 0.8,
-            ease: "power3.inOut"
+        cards.forEach((card, index) => {
+            if (index === activeIndex) {
+                // Active Card (Front Center)
+                gsap.to(card, { x: '0%', scale: 1, z: 0, opacity: 1, zIndex: 3, duration: 0.8, ease: "power3.inOut" });
+            } else if (index === nextIndex) {
+                // Next Card (Right Back)
+                gsap.to(card, { x: '50%', scale: 0.7, z: -100, opacity: 0.6, zIndex: 1, duration: 0.8, ease: "power3.inOut" });
+            } else if (index === prevIndex) {
+                // Previous Card (Left Back)
+                gsap.to(card, { x: '-50%', scale: 0.7, z: -100, opacity: 0.6, zIndex: 1, duration: 0.8, ease: "power3.inOut" });
+            } else {
+                // All other cards (Hidden in back)
+                gsap.to(card, { x: '0%', scale: 0.5, z: -200, opacity: 0, zIndex: 0, duration: 0.8, ease: "power3.inOut" });
+            }
         });
 
         // Update Pagination Dots
@@ -138,6 +121,32 @@ document.addEventListener("DOMContentLoaded", () => {
         document.addEventListener('keydown', (e) => {
             if (e.key === 'Escape' && videoModal.classList.contains('active')) {
                 closeVideoModal();
+            }
+        });
+    }
+
+    // =========================================
+    // Mobile Hamburger Menu Logic
+    // =========================================
+    const hamburgerBtn = document.getElementById('hamburgerMenu');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const closeMenuBtn = document.getElementById('closeMenu');
+
+    if (hamburgerBtn && mobileMenu && closeMenuBtn) {
+        hamburgerBtn.addEventListener('click', () => {
+            mobileMenu.classList.add('active');
+        });
+
+        const closeMobileMenu = () => {
+            mobileMenu.classList.remove('active');
+        };
+
+        closeMenuBtn.addEventListener('click', closeMobileMenu);
+
+        // Close on outside click or link click
+        mobileMenu.addEventListener('click', (e) => {
+            if (e.target === mobileMenu || e.target.tagName === 'A') {
+                closeMobileMenu();
             }
         });
     }
